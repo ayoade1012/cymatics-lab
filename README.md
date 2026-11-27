@@ -52,6 +52,10 @@ flutter build web --release --base-href /cymatics-lab/
 flutter build linux --release
 ```
 
+On Linux, `audioplayers` needs the GStreamer development packages available to
+`pkg-config` (for example `libgstreamer1.0-dev` and
+`libgstreamer-plugins-base1.0-dev`).
+
 All six platform folders are included (`android`, `ios`, `web`, `windows`,
 `macos`, `linux`).
 
