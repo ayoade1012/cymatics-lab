@@ -1,4 +1,7 @@
-# Sharp Studio — Paid ad copy (hold until stores are live)
+# Sharp Studio — Ad copy (PARKED — no budget)
+
+We are running **organic only**. Do not spend on ads. Keep these drafts ready
+for later; revisit when there is a budget and a store listing to point at.
 
 Rules:
 - Do not run ads before the store listings (or the web demo) are the destination.

@@ -98,9 +98,10 @@ hypersound.
 
 `.github/workflows/pages.yml` builds and deploys the web demo to GitHub Pages
 on every push to `main`. `.github/workflows/release.yml` builds an Android
-release APK when a `v*` tag is pushed. `.github/workflows/play-aab.yml` builds a
-signed Play Store App Bundle once the upload-key secrets are configured — see
-[`STORE.md`](STORE.md) for the full store deployment plan.
+release APK when a `v*` tag is pushed. `.github/workflows/windows-msix.yml`
+packages an MSIX for the (free) Microsoft Store using a free Windows runner.
+`.github/workflows/play-aab.yml` is parked for Google Play until there's a
+budget. See [`STORE.md`](STORE.md) for the full zero-budget distribution plan.
 
 ## Files
 

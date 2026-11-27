@@ -1,5 +1,6 @@
 name: cymatics_lab
 description: "Interactive 2D/3D/4D cymatics-style standing-wave visualiser by Sharp Studio."
+license: GPL-3.0-or-later
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -51,6 +52,18 @@ dev_dependencies:
   # package. See that file for information about deactivating specific lint
   # rules and activating additional ones.
   flutter_lints: ^6.0.0
+  msix: ^3.18.0
+
+# Microsoft Store packaging (free individual registration). The publisher
+# values must match the Partner Center account exactly.
+msix_config:
+  display_name: Cymatics Lab
+  publisher_display_name: Sharp Studio
+  identity_name: SharpStudio.CymaticsLab
+  publisher: CN=Sharp Studio
+  msix_version: 1.0.0.0
+  logo_path: assets/branding/final/store-icon-512.png
+  store: true
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec

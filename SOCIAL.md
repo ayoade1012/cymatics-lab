@@ -8,6 +8,10 @@ No accounts are created yet — account signup needs your identity and 2FA.
 YouTube). Sharp Studio posts as the brand, with `ayoade1012@gmail.com` as the
 contact address. See `social/README.md` for how posting works.
 
+**Budget reality:** all five accounts are free; paid ads are parked. Every CTA
+points to the free web demo or the free GitHub APK until a store listing is
+live. See `STORE.md` for the zero-budget distribution plan.
+
 ## The short version
 
 Do **not** open all five accounts on day one with no content. Cymatics Lab is a
