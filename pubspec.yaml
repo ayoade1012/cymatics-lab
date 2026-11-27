@@ -32,7 +32,8 @@ dependencies:
     sdk: flutter
   material_ui: ^1.1.0
   audioplayers: ^6.8.1
-  mic_stream: ^0.7.2
+  mic_stream:
+    path: plugins/mic_stream
   path_provider: ^2.1.0
   web: ^1.1.2
 

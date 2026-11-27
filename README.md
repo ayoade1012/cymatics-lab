@@ -104,5 +104,6 @@ release APK when a `v*` tag is pushed.
 - `lib/painters.dart` — 2D/3D/4D `CustomPainter` implementations
 - `lib/tone.dart` — WAV tone generation
 - `lib/pitch.dart`, `lib/fft.dart` — microphone pitch detection
+- `plugins/mic_stream` — vendored mic plugin with modern Android Gradle config
 - `lib/export.dart` — platform-aware PNG saving
 - `lib/main.dart` — UI, animation controller, and controls

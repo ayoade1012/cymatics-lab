@@ -1,0 +1,25 @@
+plugins {
+    id 'com.android.library'
+}
+
+group = 'com.code.aaron.micstream'
+version = '1.0'
+
+android {
+    namespace 'com.code.aaron.micstream'
+    compileSdk 36
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    defaultConfig {
+        minSdkVersion 21
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    lint {
+        disable 'InvalidPackage'
+    }
+}
