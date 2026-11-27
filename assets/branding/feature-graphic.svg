@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 500" role="img" aria-label="Cymatics Lab by Sharp Studio feature graphic">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b2a44"/>
+      <stop offset="1" stop-color="#050912"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#26c6da"/>
+      <stop offset="1" stop-color="#7c4dff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="500" fill="url(#bg)"/>
+  <g fill="none" stroke="#26c6da" opacity="0.16" stroke-width="2">
+    <circle cx="252" cy="250" r="214"/>
+    <circle cx="252" cy="250" r="174"/>
+    <circle cx="252" cy="250" r="134"/>
+    <circle cx="252" cy="250" r="94"/>
+  </g>
+  <g transform="translate(58,20) scale(0.82)" fill="none" stroke="#ffffff" stroke-width="24" stroke-linecap="round">
+    <path d="M190 118 L170 394"/>
+    <path d="M302 118 L282 394"/>
+    <path d="M132 208 L360 208"/>
+    <path d="M126 306 L354 306"/>
+    <path d="M336 158 C292 122 206 136 188 190 C172 238 232 262 300 282 C356 299 350 370 282 392 C236 406 196 388 172 356" stroke-width="30"/>
+  </g>
+  <path d="M60 96 L120 96" stroke="url(#mark)" stroke-width="6" stroke-linecap="round"/>
+  <text x="500" y="224" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="800" letter-spacing="2" fill="#eafcff">CYMATICS LAB</text>
+  <text x="502" y="276" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="600" letter-spacing="8" fill="#26c6da">BY SHARP STUDIO</text>
+  <text x="502" y="342" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#8be9fd">Sound made visible — 1 Hz to 1 GHz</text>
+</svg>

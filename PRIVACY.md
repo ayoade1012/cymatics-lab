@@ -61,9 +61,8 @@ ship the update with a new app version.
 
 ## Contact
 
-For privacy questions, contact Sharp Studio at: **[add your public contact email
-before publishing]**.
+For privacy questions, contact Sharp Studio at **ayoade1012@gmail.com**.
 
-> Publishing note for us: replace the placeholder above with a real monitored
-> address and publish this document at a public URL before submitting any store
-> listing. Both Google Play and Apple require a reachable privacy policy URL.
+> Publishing note: publish this document at a public URL before submitting any
+> store listing. Both Google Play and Apple require a reachable privacy policy
+> URL. The committed file can be served from the repo or added to the web build.

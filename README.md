@@ -2,7 +2,8 @@
 
 **An official Sharp Studio app.** Brand direction: [`BRAND.md`](BRAND.md) ·
 Store deployment plan: [`STORE.md`](STORE.md) · Privacy policy:
-[`PRIVACY.md`](PRIVACY.md) · Social plan: [`SOCIAL.md`](SOCIAL.md)
+[`PRIVACY.md`](PRIVACY.md) · Social plan: [`SOCIAL.md`](SOCIAL.md) and
+[`social/`](social/)
 
 **Try the web demo:** https://ayoade1012.github.io/cymatics-lab/
 

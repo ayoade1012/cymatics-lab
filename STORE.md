@@ -1,7 +1,11 @@
 # Sharp Studio — Official Store Deployment Plan
 
 App: **Cymatics Lab** · Developer identity: **Sharp Studio (individual / sole trader)**
+Public contact: **ayoade1012@gmail.com**
 Version: `1.0.0+1` · Package IDs below are now final and must not change after first submission.
+
+Ready-to-upload artwork is in `assets/branding/final/` (`store-icon-512.png`,
+`feature-graphic-1024x500.png`, `app-icon-1024.png`). See `BRAND.md`.
 
 | Platform | Bundle / package ID | Status |
 |---|---|---|

@@ -22,12 +22,25 @@ All eight marks were revised to remove the extra centre vertical stroke. The
 dollar-sign feel now comes from the two slanted `#` stems crossing the `S`,
 which keeps the mark clean at app-icon size.
 
-## Status: awaiting your pick
+## Status: official — Option 4 + Option 6 confirmed
 
-**Recommendation:** use **Option 4** as the primary app icon (rounded tile with
-the cymatics wave rings) and **Option 6** as the social/brand lockup (`SHARP
-STUDIO` wordmark). Tell me the number you prefer and I will generate the final
-512×512 store icon, adaptive icon layers, and social avatar from it.
+- **Option 4** is the official app icon (rounded tile with cymatics wave rings).
+- **Option 6** is the official brand/social lockup (`SHARP STUDIO` wordmark).
+
+Final assets are in `assets/branding/final/`:
+
+| File | Use |
+|---|---|
+| `app-icon-1024.png` | iOS marketing icon, master artwork |
+| `store-icon-512.png` | Google Play / Microsoft Store icon |
+| `social-avatar-800.png` | X, Instagram, Facebook, TikTok, YouTube avatar |
+| `brand-lockup-1024.png` | Brand/social lockup |
+| `feature-graphic-1024x500.png` | Google Play feature graphic |
+| `favicon-64.png` | Web demo favicon |
+
+Option 4 has also been wired into the Android `mipmap-*` launcher icons and the
+full iOS `AppIcon.appiconset`. Regenerate everything with
+`python3 assets/branding/build_assets.py` (needs Inkscape + Pillow).
 
 ## Studio details
 

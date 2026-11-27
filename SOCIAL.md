@@ -1,7 +1,12 @@
 # Sharp Studio — Social Media Plan (advice before accounts)
 
-You asked for advice first, so here is the strategy. No accounts are created yet,
-and none should be until the branding and the privacy policy URL are final.
+You asked for advice first, so here is the strategy. The ready-to-use content
+pack (bios, 30-day calendar, launch posts, and ad copy) is in [`social/`](social/).
+No accounts are created yet — account signup needs your identity and 2FA.
+
+**Decision taken:** all five platforms (X, Instagram, Facebook, TikTok,
+YouTube). Sharp Studio posts as the brand, with `ayoade1012@gmail.com` as the
+contact address. See `social/README.md` for how posting works.
 
 ## The short version
 
