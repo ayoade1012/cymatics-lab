@@ -1,5 +1,5 @@
 name: cymatics_lab
-description: "Interactive 2D/3D/4D cymatics-style standing-wave visualiser."
+description: "Interactive 2D/3D/4D cymatics-style standing-wave visualiser by Sharp Studio."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev

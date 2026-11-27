@@ -1,4 +1,4 @@
-package com.example.cymatics_lab
+package com.sharpstudio.cymaticslab
 
 import io.flutter.embedding.android.FlutterActivity
 

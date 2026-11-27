@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Sharp Studio minimal hashtag S dollar mark">
+  <rect width="512" height="512" fill="#07111f"/>
+  <g fill="none" stroke="#26c6da" stroke-width="26" stroke-linecap="round">
+    <path d="M190 118 L170 394"/>
+    <path d="M302 118 L282 394"/>
+    <path d="M132 208 L360 208"/>
+    <path d="M126 306 L354 306"/>
+  </g>
+  <path d="M336 158 C292 122 206 136 188 190 C172 238 232 262 300 282 C356 299 350 370 282 392 C236 406 196 388 172 356" fill="none" stroke="#eafcff" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

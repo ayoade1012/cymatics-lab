@@ -1,5 +1,9 @@
 # Cymatics Lab
 
+**An official Sharp Studio app.** Brand direction: [`BRAND.md`](BRAND.md) ·
+Store deployment plan: [`STORE.md`](STORE.md) · Privacy policy:
+[`PRIVACY.md`](PRIVACY.md) · Social plan: [`SOCIAL.md`](SOCIAL.md)
+
 **Try the web demo:** https://ayoade1012.github.io/cymatics-lab/
 
 An interactive Flutter visualiser that maps a frequency control
@@ -93,7 +97,9 @@ hypersound.
 
 `.github/workflows/pages.yml` builds and deploys the web demo to GitHub Pages
 on every push to `main`. `.github/workflows/release.yml` builds an Android
-release APK when a `v*` tag is pushed.
+release APK when a `v*` tag is pushed. `.github/workflows/play-aab.yml` builds a
+signed Play Store App Bundle once the upload-key secrets are configured — see
+[`STORE.md`](STORE.md) for the full store deployment plan.
 
 ## Files
 

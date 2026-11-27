@@ -15,7 +15,9 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>cymatics_lab</string>
+	<string>Cymatics Lab</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Cymatics Lab uses the microphone to detect the pitch of a note or sung tone and turn it into a visual pattern. Audio is processed on your device and is never recorded, stored, or uploaded.</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>

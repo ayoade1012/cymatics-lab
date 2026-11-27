@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Sharp Studio knockout outline hashtag S dollar mark">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#26c6da"/>
+      <stop offset="1" stop-color="#7c4dff"/>
+    </linearGradient>
+    <mask id="cut">
+      <rect width="512" height="512" fill="white"/>
+      <g fill="none" stroke="black" stroke-width="28" stroke-linecap="round">
+        <path d="M190 118 L170 394"/>
+        <path d="M302 118 L282 394"/>
+        <path d="M132 208 L360 208"/>
+        <path d="M126 306 L354 306"/>
+        <path d="M336 158 C292 122 206 136 188 190 C172 238 232 262 300 282 C356 299 350 370 282 392 C236 406 196 388 172 356" stroke-width="34"/>
+      </g>
+    </mask>
+  </defs>
+  <rect width="512" height="512" rx="104" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="104" fill="white" mask="url(#cut)" opacity="0.96"/>
+</svg>

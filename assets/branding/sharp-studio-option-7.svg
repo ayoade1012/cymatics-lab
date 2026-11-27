@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Sharp Studio circular badge hashtag S dollar mark">
+  <rect width="512" height="512" fill="#08111d"/>
+  <circle cx="256" cy="256" r="206" fill="none" stroke="#26c6da" stroke-width="8"/>
+  <circle cx="256" cy="256" r="182" fill="none" stroke="#8be9fd" stroke-width="2" opacity="0.45"/>
+  <g fill="none" stroke="#eafcff" stroke-width="26" stroke-linecap="round">
+    <path d="M190 126 L172 372"/>
+    <path d="M302 126 L284 372"/>
+    <path d="M138 210 L360 210"/>
+    <path d="M132 306 L354 306"/>
+    <path d="M334 166 C292 132 208 144 190 196 C176 240 234 262 300 284 C352 302 344 368 278 388 C234 401 198 384 176 354" stroke-width="32"/>
+  </g>
+  <text x="256" y="448" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" letter-spacing="8" fill="#8be9fd">SHARP</text>
+</svg>

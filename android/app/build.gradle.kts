@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.cymatics_lab"
+    namespace = "com.sharpstudio.cymaticslab"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -15,8 +15,7 @@ android {
     }
 
     defaultConfig {
-        // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
-        applicationId = "com.example.cymatics_lab"
+        applicationId = "com.sharpstudio.cymaticslab"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion
@@ -29,11 +28,28 @@ android {
         versionName = flutter.versionName
     }
 
+    // Play Store upload signing. Set the four ANDROID_UPLOAD_* environment
+    // variables in CI to sign with a dedicated upload key. Local builds without
+    // those variables keep using the debug key so `flutter run --release` works.
+    val uploadKeystore = System.getenv("ANDROID_UPLOAD_KEYSTORE")
+    signingConfigs {
+        if (uploadKeystore != null) {
+            create("upload") {
+                storeFile = file(uploadKeystore)
+                storePassword = System.getenv("ANDROID_UPLOAD_STORE_PASSWORD").orEmpty()
+                keyAlias = System.getenv("ANDROID_UPLOAD_KEY_ALIAS").orEmpty()
+                keyPassword = System.getenv("ANDROID_UPLOAD_KEY_PASSWORD").orEmpty()
+            }
+        }
+    }
+
     buildTypes {
         release {
-            // TODO: Add your own signing config for the release build.
-            // Signing with the debug keys for now, so `flutter run --release` works.
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = if (uploadKeystore != null) {
+                signingConfigs.getByName("upload")
+            } else {
+                signingConfigs.getByName("debug")
+            }
         }
     }
 }
