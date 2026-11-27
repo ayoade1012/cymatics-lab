@@ -59,7 +59,8 @@ $19 flow.
 **Our steps**
 - `.github/workflows/windows-msix.yml` builds the Windows Flutter app on a free
   GitHub `windows-latest` runner and packages an MSIX. You don't need a Windows
-  machine.
+  machine. This workflow has already been run successfully and produced the
+  MSIX artifact.
 - We sign with a self-signed certificate whose subject must match the publisher
   name in Partner Center (usually `CN=Sharp Studio`). Tell me the exact
   publisher name Partner Center shows and I'll set it.
