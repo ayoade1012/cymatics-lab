@@ -1,7 +1,8 @@
 # Cymatics Lab
 
 **An official Sharp Studio app.** Brand direction: [`BRAND.md`](BRAND.md) ·
-Store deployment plan: [`STORE.md`](STORE.md) · Privacy policy:
+Store deployment plan: [`STORE.md`](STORE.md) · Earning plan (Nigeria):
+[`MONETIZATION.md`](MONETIZATION.md) · Privacy policy:
 [`PRIVACY.md`](PRIVACY.md) · Social plan: [`SOCIAL.md`](SOCIAL.md) and
 [`social/`](social/)
 

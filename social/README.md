@@ -9,7 +9,8 @@ photos, YouTube banner, and link previews.
 | `profiles.md` | Display names, handles, bios, pinned posts, links |
 | `calendar.md` | 30-day posting plan with captions and hashtags |
 | `launch.md` | Launch announcements for all five platforms |
-| `ads.md` | Paid ad copy variants (use only after store listings are live) |
+| `ads.md` | Paid ad copy variants (PARKED — no budget) |
+| `offer.md` | Ready-to-list custom render + PNG pack copy for Selar / Paystack |
 
 ## Posting workflow — what I can and cannot do
 

@@ -119,9 +119,11 @@ slower. IzzyOnDroid is the faster free win.
 
 ## Free monetisation (optional, no upfront cost)
 
-If you want to test earning later: GitHub Sponsors, Ko-fi, or Buy Me a Coffee
-all cost $0 to open and only take a cut when someone actually supports you. No
-paywall or store integration is needed for any of the free routes above.
+Ko-fi, Buy Me a Coffee and a plain Stripe checkout **do not work in Nigeria**.
+Nigeria-friendly routes (Selar, Paystack, Gumroad bank payout, GitHub Sponsors,
+YouTube) and the ready-to-sell PNG product ideas are in
+[`MONETIZATION.md`](MONETIZATION.md). Nothing collects money automatically
+until one of those checkouts is connected.
 
 ## Checklist
 
